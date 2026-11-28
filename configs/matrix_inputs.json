@@ -1,0 +1,20 @@
+{
+  "ARC": {
+    "all_cells": "data/ARC/all_cells_master.csv",
+    "counts23": "data/ARC/frozen/gene_expression_matrices/panel23_counts/panel23_exact_count_coverage_aware.csv",
+    "counts21": "data/ARC/frozen/gene_expression_matrices/panel21_scoring/panel21_exact_count_coverage_aware.csv",
+    "coverage23": "data/ARC/frozen/gene_expression_matrices/panel23_counts/panel23_round_coverage_fraction_4px.csv",
+    "classes": "data/ARC/frozen/cell_classification/classified_cells/ARC_multisample_final_broad_compartment_master.csv",
+    "primary": "data/ARC/frozen/neuronal_programs/neuron_cohorts/ARTICLE_PRIMARY_03b_core_plus_supported_neurons.csv",
+    "extended": "data/ARC/frozen/neuronal_programs/neuron_cohorts/ARTICLE_EXTENDED_primary_plus_stable_N3_neurons.csv",
+    "lumen": "data/ARC/frozen/spatial_3v_distance/lumen_coordinates/ARC_REP1-4_3V_lumen_distance_by_cell.csv",
+    "loso": "data/ARC/frozen/loso_validation/predictions/LOSO_cell_predictions.csv"
+  },
+  "SSC": {
+    "matrix": "data/SSC/SSC_expression_18genes.csv",
+    "annotations": "data/SSC/SSC_cell_annotations.csv"
+  },
+  "feeding": {
+    "directory": "data/Fasted_Refed"
+  }
+}

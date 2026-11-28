@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+work/
+results/
+data_raw/
+*.czi
+*.Rdata
+*.RData
+*.rds

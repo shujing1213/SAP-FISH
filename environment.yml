@@ -1,0 +1,27 @@
+# Unpinned dependency template, not a tested environment lock.
+name: sap-fish
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.10
+  - numpy
+  - pandas
+  - scipy
+  - scikit-image
+  - scikit-learn
+  - tifffile
+  - matplotlib
+  - seaborn
+  - pillow
+  - openpyxl
+  - simpleitk
+  - pip
+  - pip:
+      - aicspylibczi
+      - czifile
+      - napari[all]
+      - cellpose
+      - torch
+# Choose Cellpose/Torch/CUDA versions matching the preserved model calls.
+# R: Seurat, harmony, dplyr, tidyverse, Matrix, data.table, ggplot2,
+# patchwork, ragg, svglite, glmnet, nnet and libraries declared in R sources.

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite SAP-FISH software using this metadata; publication details are pending."
+title: "SAP-FISH analysis code"
+type: software
+license: MIT
+authors:
+  - family-names: Huang
+    given-names: Shujing
+abstract: >-
+  Release candidate of analysis methods, sample parameters and small source
+  tables for SAP-FISH microscopy, spatial RNA quantification, transcriptomic
+  reference comparisons, multi-animal integration and feeding-state statistics.
+keywords:
+  - RNA FISH
+  - spatial transcriptomics
+  - SAP-FISH

@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "frozen_program_labels": {
+    "NRP_C1": "Agrp-like",
+    "NRP_C2": "Ppp1r17/Sst-like",
+    "NRP_C3": "Slc17a6/Tac2-like",
+    "NRP_C4": "Slc32a1/Th-like",
+    "NRP_C5": "Cartpt/Pomc-like"
+  },
+  "n_step03b_primary_core_plus_supported_cells": 829,
+  "n_extended_article_cells": 1502,
+  "final_program_layer_frozen": true
+}

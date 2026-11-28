@@ -1,0 +1,2 @@
+﻿analysis_layer,n_cells,n_conservative_assigned,conservative_coverage,conservative_accuracy_among_assigned,conservative_overall_recall,forced_top1_accuracy
+PRIMARY,829,667,0.804583835946924,0.815592203898051,0.6562123039806996,0.7949336550060314

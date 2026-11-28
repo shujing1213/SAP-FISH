@@ -1,0 +1,180 @@
+{
+  "czi_landmarks": {
+    "TARGET_ROUNDS": "{'R3': '3R- 10 11 12.czi', 'R4': '4R- 1 2 3.czi', 'R5': '5R-7 8 9.czi', 'R6': '6R-16 17 6.czi', 'R7': '7R-4 5 18.czi'}",
+    "R1_NAME": "'1R-19 20 9.czi'"
+  },
+  "czi_rigid_bspline": {
+    "ROUNDS_TO_PROCESS": "[{'id': 'R3', 'raw_czi': '3R- 10 11 12.czi', 'csv': 'r3_landmarks.csv'}, {'id': 'R4', 'raw_czi': '4R- 1 2 3 .czi', 'csv': 'r4_landmarks.csv'}, {'id': 'R5', 'raw_czi': '5R-7 8 9.czi', 'csv': 'r5_landmarks.csv'}, {'id': 'R6', 'raw_czi': '6R-16 17 6.czi', 'csv': 'r6_landmarks.csv'}, {'id': 'R7', 'raw_czi': '7R-4 5 18.czi', 'csv': 'r7_landmarks.csv'}]",
+    "R1_RAW_CZI_NAME": "'1R-19 20 9.czi'",
+    "PIXEL_SIZE_UM": "0.2071606"
+  },
+  "tiff_manifest": {},
+  "tiff_landmarks": {},
+  "tiff_similarity": {
+    "TRANSFORM_TYPE": "'similarity'"
+  },
+  "tiff_cellpose": {
+    "CELLPOSE_DIAMETER": "None",
+    "CELLPROB_THRESHOLD": "0.0",
+    "FLOW_THRESHOLD": "0.4",
+    "QC_ROI_SIZE": "900"
+  },
+  "curate_nuclei": {
+    "ADD_NUCLEUS_RADIUS_PX": "7",
+    "ADD_OVERWRITES_EXISTING_LABELS": "False",
+    "QC_ROI_SIZE": "1000",
+    "NUCLEUS_MASK": "'data_processed/segmentation/ARC_1R_nuclei_masks.tif'"
+  },
+  "expand_nuclei": {
+    "EXPANSION_PIXELS_LIST": "[4]",
+    "QC_ROI_SIZE": "900",
+    "NUCLEUS_MASK": "'data_processed/segmentation_analysis_mask/ARC_1R_nuclei_mask_filtered_analysis.tif'"
+  },
+  "excitatory_depth": {
+    "TARGET_MARKERS": "['Cux2', 'Rorb', 'Tox', 'Foxp2', 'Zfpm2']"
+  },
+  "inhibitory_depth": {
+    "SUBTYPE_ORDER": "['Vip', 'Sst', 'Pvalb', 'Lamp5']",
+    "DISPLAY_GROUP": "{'Vip': 'Vip', 'Sst': 'Sst', 'Grin3a': 'Sst', 'Pvalb': 'Pvalb', 'Slit2': 'Pvalb', 'Lamp5': 'Lamp5', 'Int_Lamp5': 'Lamp5'}"
+  },
+  "lumen_distance": {
+    "CENTROID_Y_COLUMN": "'nucleus_centroid_y'",
+    "CENTROID_X_COLUMN": "'nucleus_centroid_x'"
+  },
+  "feeding_statistics": {
+    "GENES": "('Baiap2', 'Vgf')",
+    "STATES": "('Neg', 'Low', 'Med', 'High')",
+    "SCORES": "{'Neg': 0, 'Low': 1, 'Med': 2, 'High': 3}",
+    "REQUIRED": "('Fig6D_02_candidate_cell_expression_states.csv', 'Fig6D_02_animal_expression_state_composition.csv')"
+  },
+  "finalize_marker_profiles": {
+    "EXPECTED_SAMPLES": "('REP1', 'REP2', 'REP3', 'REP4')",
+    "FROZEN_PROGRAMS": "('Agrp-like', 'Ppp1r17/Sst-like', 'Slc17a6/Tac2-like', 'Slc32a1/Th-like', 'Cartpt/Pomc-like')",
+    "NEURON_IDENTITY_GENES": "('Tac2', 'Th', 'Fezf1', 'Cartpt', 'Nts', 'Htr3b', 'Ppp1r17', 'Agrp', 'Pomc', 'Sst', 'Slc17a6', 'Slc32a1', 'Ghrh', 'Cck')",
+    "EPS": "1e-12"
+  },
+  "validate_loso": {
+    "OUTPUT_STEP_NAME": "'loso_neuron_program_validation'",
+    "EXPECTED_SAMPLES": "('REP1', 'REP2', 'REP3', 'REP4')",
+    "FROZEN_PROGRAMS": "('Agrp-like', 'Ppp1r17/Sst-like', 'Slc17a6/Tac2-like', 'Slc32a1/Th-like', 'Cartpt/Pomc-like')",
+    "NEURON_IDENTITY_GENES": "('Tac2', 'Th', 'Fezf1', 'Cartpt', 'Nts', 'Htr3b', 'Ppp1r17', 'Agrp', 'Pomc', 'Sst', 'Slc17a6', 'Slc32a1', 'Ghrh', 'Cck')",
+    "EXPLICITLY_EXCLUDED_FROM_IDENTITY": "('Vgf', 'Baiap2', 'Rax', 'Ccdc153', 'Tshb', 'Slco1c1', 'Mog', 'Aif1', 'Gfap', 'Col1a1', 'Pdgfra')",
+    "FISH_MIN_OBSERVED_GENES": "6",
+    "EPS": "1e-12",
+    "STRICT_FILENAME": "'ARTICLE_STRICT_03b_core_consensus_neurons.csv'",
+    "PRIMARY_FILENAME": "'ARTICLE_PRIMARY_03b_core_plus_supported_neurons.csv'",
+    "EXACT_PERCENTILE_FILENAME": "'panel21_exact_samplewise_zero_preserving_percentile.csv'",
+    "WITHIN_PERCENTILE_FILENAME": "'panel21_within1px_samplewise_zero_preserving_percentile.csv'"
+  },
+  "compare_animal_profiles": {
+    "GENERAL_MASTER_FILENAME": "'ARC_multisample_general_eligible_master.csv'",
+    "PRIMARY_FILENAME": "'ARTICLE_PRIMARY_03b_core_plus_supported_neurons.csv'",
+    "EXTENDED_FILENAME": "'ARTICLE_EXTENDED_primary_plus_stable_N3_neurons.csv'",
+    "EXPECTED_SAMPLES": "('REP1', 'REP2', 'REP3', 'REP4')",
+    "FROZEN_PROGRAMS": "('Agrp-like', 'Ppp1r17/Sst-like', 'Slc17a6/Tac2-like', 'Slc32a1/Th-like', 'Cartpt/Pomc-like')",
+    "NEURON_IDENTITY_GENES": "('Tac2', 'Th', 'Fezf1', 'Cartpt', 'Nts', 'Htr3b', 'Ppp1r17', 'Agrp', 'Pomc', 'Sst', 'Slc17a6', 'Slc32a1', 'Ghrh', 'Cck')",
+    "EXACT_SUFFIX": "'__exact_exclusive_count_coverage_aware'",
+    "EXPECTED_LAYER_COUNTS": "{'PRIMARY': 829, 'EXTENDED': 1502}",
+    "EXPECTED_PRIMARY_COUNTS": "{'REP1': {'Agrp-like': 52, 'Cartpt/Pomc-like': 29, 'Ppp1r17/Sst-like': 17, 'Slc17a6/Tac2-like': 16, 'Slc32a1/Th-like': 43}, 'REP2': {'Agrp-like': 36, 'Cartpt/Pomc-like': 30, 'Ppp1r17/Sst-like': 4, 'Slc17a6/Tac2-like': 6, 'Slc32a1/Th-like': 11}, 'REP3': {'Agrp-like': 62, 'Cartpt/Pomc-like': 55, 'Ppp1r17/Sst-like': 27, 'Slc17a6/Tac2-like': 61, 'Slc32a1/Th-like': 41}, 'REP4': {'Agrp-like': 91, 'Cartpt/Pomc-like': 74, 'Ppp1r17/Sst-like': 36, 'Slc17a6/Tac2-like': 75, 'Slc32a1/Th-like': 63}}",
+    "EXPECTED_EXTENDED_COUNTS": "{'REP1': {'Agrp-like': 96, 'Cartpt/Pomc-like': 66, 'Ppp1r17/Sst-like': 30, 'Slc17a6/Tac2-like': 43, 'Slc32a1/Th-like': 51}, 'REP2': {'Agrp-like': 105, 'Cartpt/Pomc-like': 73, 'Ppp1r17/Sst-like': 27, 'Slc17a6/Tac2-like': 31, 'Slc32a1/Th-like': 35}, 'REP3': {'Agrp-like': 131, 'Cartpt/Pomc-like': 86, 'Ppp1r17/Sst-like': 56, 'Slc17a6/Tac2-like': 104, 'Slc32a1/Th-like': 58}, 'REP4': {'Agrp-like': 144, 'Cartpt/Pomc-like': 100, 'Ppp1r17/Sst-like': 60, 'Slc17a6/Tac2-like': 114, 'Slc32a1/Th-like': 92}}",
+    "EPS": "1e-12"
+  },
+  "select_feeding_candidates": {
+    "SAMPLE_ORDER": "['FASTED_REP1', 'FASTED_REP2', 'FASTED_REP3', 'REFED_REP2', 'REFED_REP3', 'REFED_REP4']",
+    "CONDITION_MAP": "{'FASTED_REP1': 'Fasted', 'FASTED_REP2': 'Fasted', 'FASTED_REP3': 'Fasted', 'REFED_REP2': 'Refed', 'REFED_REP3': 'Refed', 'REFED_REP4': 'Refed'}",
+    "HIGHCONF_PERCENTILE": "0.75",
+    "PPP_PRIMARY_COUNT": "'Ppp1r17__exact_exclusive_count_coverage_aware'",
+    "SLC_PRIMARY_COUNT": "'Slc17a6__exact_exclusive_count_coverage_aware'",
+    "PPP_PRIMARY_DENSITY": "'Ppp1r17__exact_exclusive_count_density_per_1000px'",
+    "TRUE_VALUES": "{'1', 'y', 'yes', 'true', 't'}",
+    "FALSE_VALUES": "{'false', '0', 'f', 'n', 'no'}"
+  },
+  "baiap2_expression": {
+    "SAMPLE_ORDER": "['FASTED_REP1', 'FASTED_REP2', 'FASTED_REP3', 'REFED_REP2', 'REFED_REP3', 'REFED_REP4']",
+    "CONDITION_MAP": "{'FASTED_REP1': 'Fasted', 'FASTED_REP2': 'Fasted', 'FASTED_REP3': 'Fasted', 'REFED_REP2': 'Refed', 'REFED_REP3': 'Refed', 'REFED_REP4': 'Refed'}",
+    "PRIMARY_COUNT": "'Baiap2__exact_exclusive_count_coverage_aware'",
+    "PRIMARY_DENSITY": "'Baiap2__exact_exclusive_count_density_per_1000px'",
+    "PRIMARY_LOG_DENSITY": "'Baiap2__log1p_exact_exclusive_count_density_per_1000px'",
+    "PRIMARY_ENDPOINT": "'delta_positive_fraction_candidate_minus_reference'",
+    "DENSITY_ENDPOINT": "'delta_mean_log1p_density_candidate_minus_reference'",
+    "TRUE_VALUES": "{'1', 'y', 'yes', 'true', 't'}",
+    "FALSE_VALUES": "{'false', '0', 'f', 'n', 'no'}"
+  },
+  "vgf_expression": {
+    "SAMPLE_ORDER": "['FASTED_REP1', 'FASTED_REP2', 'FASTED_REP3', 'REFED_REP2', 'REFED_REP3', 'REFED_REP4']",
+    "CONDITION_MAP": "{'FASTED_REP1': 'Fasted', 'FASTED_REP2': 'Fasted', 'FASTED_REP3': 'Fasted', 'REFED_REP2': 'Refed', 'REFED_REP3': 'Refed', 'REFED_REP4': 'Refed'}",
+    "PRIMARY_COUNT": "'Vgf__exact_exclusive_count_coverage_aware'",
+    "PRIMARY_DENSITY": "'Vgf__exact_exclusive_count_density_per_1000px'",
+    "PRIMARY_LOG_DENSITY": "'Vgf__log1p_exact_exclusive_count_density_per_1000px'",
+    "PRIMARY_ENDPOINT": "'delta_positive_fraction_candidate_minus_reference'",
+    "DENSITY_ENDPOINT": "'delta_mean_log1p_density_candidate_minus_reference'",
+    "TRUE_VALUES": "{'1', 'y', 'yes', 'true', 't'}",
+    "FALSE_VALUES": "{'false', '0', 'f', 'n', 'no'}"
+  },
+  "mismatch_spot_counts": {
+    "DAPI_CHANNEL": "0",
+    "SPOT_CHANNEL": "1",
+    "SPOT_THRESHOLD": "6000",
+    "BACKGROUND_SIGMA": "6.0",
+    "MIN_SPOT_AREA": "2",
+    "SPOT_MIN_DISTANCE": "3",
+    "MAX_SPOT_AREA": "150",
+    "DAPI_SMOOTH_SIGMA": "3.0",
+    "MIN_NUCLEUS_AREA": "400",
+    "MAX_NUCLEUS_AREA": "20000",
+    "NUCLEUS_MIN_DISTANCE": "18",
+    "EXCLUDE_BORDER_NUCLEI": "True"
+  },
+  "tissue_background_spots": {
+    "FILES_TO_PROCESS": "['misa-EGFP-Lpic.czi', 'misa-EGFP-Lpic-2.czi', 'misa-EGFP-Lpic-3.czi', 'P4-EGFP-Lpic-1.czi', 'P4-EGFP-Lpic-2.czi', 'P4-EGFP-Lpic-3.czi']",
+    "FISH_CHANNEL_INDEX": "0",
+    "DAPI_CHANNEL_INDEX": "1",
+    "SIGNAL_SIGMA_UM": "0.35",
+    "BACKGROUND_SIGMA_UM": "2.0",
+    "MIN_SPOT_DISTANCE_UM": "0.75",
+    "DETECTION_SNR": "7.0",
+    "EXCLUDE_BORDER_UM": "2.0",
+    "DISPLAY_LOW_PERCENTILE": "0.5",
+    "DISPLAY_HIGH_PERCENTILE": "99.8",
+    "QC_DPI": "220",
+    "MAX_SPOTS_DRAWN_OVERVIEW": "30000",
+    "QC_CROP_SIZE_UM": "250.0",
+    "QC_CROP_CENTERS": "[(0.25, 0.3), (0.5, 0.3), (0.75, 0.3), (0.25, 0.65), (0.5, 0.65), (0.75, 0.65)]"
+  },
+  "probe_experiment_means": {
+    "REPLICATES": "['sample1', 'sample2', 'sample3']"
+  },
+  "tissue_reference": {
+    "FILES_TO_PROCESS": "['misa-EGFP-Lpic.czi', 'misa-EGFP-Lpic-2.czi', 'misa-EGFP-Lpic-3.czi', 'P4-EGFP-Lpic.czi']",
+    "DAPI_CHANNEL_INDEX": "0",
+    "WORKING_PIXEL_SIZE_UM": "2.0",
+    "GAUSSIAN_SIGMA_UM": "10.0",
+    "THRESHOLD_SCALE": "0.7",
+    "CLOSING_RADIUS_UM": "14.0",
+    "MIN_OBJECT_AREA_UM2": "20000.0",
+    "MAX_HOLE_AREA_TO_FILL_UM2": "8000.0",
+    "DISPLAY_LOW_PERCENTILE": "1.0",
+    "DISPLAY_HIGH_PERCENTILE": "99.8",
+    "REFERENCE_DPI": "300",
+    "QC_DPI": "220"
+  },
+  "tissue_rois": {
+    "FILES_TO_PROCESS": "['misa-EGFP-Lpic.czi', 'P4-EGFP-Lpic-1.czi', 'misa-EGFP-Lpic-2.czi', 'P4-EGFP-Lpic-2.czi', 'misa-EGFP-Lpic-3.czi', 'P4-EGFP-Lpic-3.czi']",
+    "DAPI_CHANNEL_INDEX": "1",
+    "ROI_SIZE_UM": "300.0",
+    "MOSAIC_GAP_UM": "300.0",
+    "DISPLAY_LOW_PERCENTILE": "1.0",
+    "DISPLAY_HIGH_PERCENTILE": "99.8"
+  },
+  "tissue_background_quantification": {
+    "STEP02_TIMESTAMP": "'20261004_150412'",
+    "STEP03_TIMESTAMP": "'20261004_151231'",
+    "EXPECTED_FILES": "['misa-EGFP-Lpic.czi', 'misa-EGFP-Lpic-2.czi', 'misa-EGFP-Lpic-3.czi', 'P4-EGFP-Lpic-1.czi', 'P4-EGFP-Lpic-2.czi', 'P4-EGFP-Lpic-3.czi']",
+    "EXPECTED_CONDITION": "{'misa-EGFP-Lpic.czi': 'SNAIL', 'misa-EGFP-Lpic-2.czi': 'SNAIL', 'misa-EGFP-Lpic-3.czi': 'SNAIL', 'P4-EGFP-Lpic-1.czi': 'SAP_P4', 'P4-EGFP-Lpic-2.czi': 'SAP_P4', 'P4-EGFP-Lpic-3.czi': 'SAP_P4'}",
+    "REGION_ORDER": "['CC', 'nonCC']",
+    "CONDITION_ORDER": "['SNAIL', 'SAP_P4']",
+    "ROI_AREA_MM2": "0.09"
+  },
+  "czi_manual_rigid": {},
+  "czi_bspline_single": {}
+}

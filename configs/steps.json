@@ -1,0 +1,148 @@
+{
+  "czi_landmarks": {
+    "path": "image_processing/registration/czi_landmarks.py",
+    "roots": [
+      "project_root"
+    ]
+  },
+  "czi_rigid_bspline": {
+    "path": "image_processing/registration/czi_rigid_bspline.py",
+    "roots": [
+      "project_root"
+    ]
+  },
+  "tiff_manifest": {
+    "path": "image_processing/registration/tiff_manifest.py",
+    "roots": [
+      "get_project_root"
+    ]
+  },
+  "tiff_landmarks": {
+    "path": "image_processing/registration/tiff_landmarks.py",
+    "roots": [
+      "get_project_root"
+    ]
+  },
+  "tiff_similarity": {
+    "path": "image_processing/registration/tiff_similarity.py",
+    "roots": [
+      "get_project_root"
+    ]
+  },
+  "tiff_cellpose": {
+    "path": "image_processing/segmentation/tiff_cellpose.py",
+    "roots": [
+      "get_project_root"
+    ]
+  },
+  "curate_nuclei": {
+    "path": "image_processing/segmentation/curate_nuclei.py",
+    "roots": [
+      "get_project_root"
+    ]
+  },
+  "expand_nuclei": {
+    "path": "image_processing/segmentation/expand_nuclei.py",
+    "roots": [
+      "get_project_root"
+    ]
+  },
+  "excitatory_depth": {
+    "path": "analysis/SSC/excitatory_depth.py",
+    "roots": [
+      "PROJECT_ROOT"
+    ]
+  },
+  "inhibitory_depth": {
+    "path": "analysis/SSC/inhibitory_depth.py",
+    "roots": [
+      "PROJECT_ROOT"
+    ]
+  },
+  "lumen_distance": {
+    "path": "analysis/ARC/lumen_distance.py",
+    "roots": [
+      "PROJECT_ROOT"
+    ]
+  },
+  "feeding_statistics": {
+    "path": "analysis/feeding_state/feeding_statistics.py",
+    "roots": []
+  },
+  "finalize_marker_profiles": {
+    "path": "analysis/ARC/finalize_marker_profiles.py",
+    "roots": [
+      "PROJECT_ROOT_DEFAULT"
+    ]
+  },
+  "validate_loso": {
+    "path": "analysis/ARC/validation/validate_loso.py",
+    "roots": [
+      "PROJECT_ROOT_DEFAULT"
+    ]
+  },
+  "compare_animal_profiles": {
+    "path": "analysis/ARC/validation/compare_animal_profiles.py",
+    "roots": [
+      "PROJECT_ROOT_DEFAULT"
+    ]
+  },
+  "select_feeding_candidates": {
+    "path": "analysis/feeding_state/select_feeding_candidates.py",
+    "roots": []
+  },
+  "baiap2_expression": {
+    "path": "analysis/feeding_state/baiap2_expression.py",
+    "roots": []
+  },
+  "vgf_expression": {
+    "path": "analysis/feeding_state/vgf_expression.py",
+    "roots": []
+  },
+  "mismatch_spot_counts": {
+    "path": "method_performance/mismatch_spot_counts.py",
+    "roots": [
+      "PROJECT_ROOT"
+    ]
+  },
+  "tissue_background_spots": {
+    "path": "method_performance/tissue_background_spots.py",
+    "roots": [
+      "PROJECT_ROOT"
+    ]
+  },
+  "probe_experiment_means": {
+    "path": "method_performance/probe_experiment_means.py",
+    "roots": []
+  },
+  "tissue_reference": {
+    "path": "method_performance/tissue_reference.py",
+    "roots": [
+      "PROJECT_ROOT"
+    ]
+  },
+  "tissue_rois": {
+    "path": "method_performance/tissue_rois.py",
+    "roots": [
+      "PROJECT_ROOT"
+    ]
+  },
+  "tissue_background_quantification": {
+    "path": "method_performance/tissue_background_quantification.py",
+    "roots": [
+      "PROJECT_ROOT"
+    ]
+  },
+  "czi_manual_rigid": {
+    "path": "image_processing/registration/czi_manual_rigid.py",
+    "roots": [
+      "project_root"
+    ]
+  },
+  "czi_bspline_single": {
+    "path": "image_processing/registration/czi_bspline_single.py",
+    "roots": [
+      "project_root"
+    ]
+  }
+}
